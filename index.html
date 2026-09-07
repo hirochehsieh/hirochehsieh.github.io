@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>正豐生化科技｜免登記植物保護資材登記代辦</title>
+<meta name="description" content="正豐生化科技專營免登記植物保護資材產品登錄代辦：配方法規比對、成分含量表、來源暨安全性聲明書、製程說明書、產品標示樣張與送件補正協助，一次到位。">
+<meta name="theme-color" content="#EFEBDD">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:site_name" content="正豐生化科技股份有限公司">
+<meta property="og:title" content="正豐生化科技｜免登記植物保護資材登記代辦">
+<meta property="og:description" content="從配方，到核准字號。法規比對、文件撰擬、送件與補正協助，一次到位。">
+<meta name="twitter:card" content="summary">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700;900&family=Noto+Sans+TC:wght@400;500;700&family=IBM+Plex+Mono:wght@500;600&display=swap">
+
+<style>
+  :root{
+    color-scheme:light dark;
+    --paper:#EFEBDD;
+    --paper-alt:#E6E0CC;
+    --card:#F7F4E9;
+    --ink:#2A2419;
+    --ink-soft:#5C5445;
+    --ink-faint:#8A8271;
+    --line:#D3CBB0;
+    --line-strong:#B7AD8C;
+    --camellia:#8B5A2B;
+    --leaf:#3E5B41;
+    --leaf-soft:#E1E8DE;
+    --seal:#B23A2E;
+    --seal-ink:#FBF3EC;
+    --focus:#3E5B41;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --paper:#1B1712;
+      --paper-alt:#231E17;
+      --card:#221D16;
+      --ink:#ECE4D2;
+      --ink-soft:#C2B79E;
+      --ink-faint:#8F846C;
+      --line:#3B3427;
+      --line-strong:#544A37;
+      --camellia:#D79A5C;
+      --leaf:#7FA582;
+      --leaf-soft:#212B22;
+      --seal:#E2584A;
+      --seal-ink:#2A1512;
+    }
+  }
+
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Noto Sans TC","Noto Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+    line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{
+    font-family:"Noto Serif TC","Noto Serif",serif;
+    font-weight:900;
+    text-wrap:balance;
+    color:var(--ink);
+    margin:0;
+  }
+  img{max-width:100%;}
+  a{color:inherit;}
+  .mono{font-family:"IBM Plex Mono",ui-monospace,monospace;font-variant-numeric:tabular-nums;}
+
+  .wrap{max-width:1040px;margin:0 auto;padding:0 28px;}
+
+  .topbar{border-bottom:1px solid var(--line);background:var(--paper);}
+  .topbar-inner{
+    max-width:1040px;margin:0 auto;padding:18px 28px;
+    display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  }
+  .brand{
+    font-family:"Noto Serif TC",serif;font-weight:900;font-size:1.15rem;letter-spacing:.02em;
+    display:flex;align-items:baseline;gap:8px;
+  }
+  .brand small{
+    font-family:"IBM Plex Mono",monospace;font-weight:500;font-size:.65rem;
+    color:var(--ink-faint);letter-spacing:.12em;text-transform:uppercase;
+  }
+  .topnav{display:flex;gap:22px;font-size:.86rem;color:var(--ink-soft);flex-wrap:wrap;}
+  .topnav a{text-decoration:none;border-bottom:1px solid transparent;padding-bottom:2px;transition:border-color .15s ease,color .15s ease;}
+  .topnav a:hover,.topnav a:focus-visible{color:var(--leaf);border-color:var(--leaf);}
+  .topnav a:focus-visible{outline:2px solid var(--focus);outline-offset:3px;border-radius:2px;}
+
+  .hero{padding:64px 0 56px;}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:start;}
+  .eyebrow{
+    font-family:"IBM Plex Mono",monospace;font-size:.72rem;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--leaf);display:flex;align-items:center;gap:10px;margin-bottom:18px;
+  }
+  .eyebrow::before{content:"";width:22px;height:1px;background:var(--leaf);display:inline-block;}
+  .hero h1{font-size:clamp(2.1rem,4vw,3.05rem);line-height:1.22;}
+  .hero h1 .accent{color:var(--camellia);}
+  .hero p.lede{margin-top:22px;font-size:1.08rem;color:var(--ink-soft);max-width:34em;}
+  .cta-row{display:flex;gap:14px;margin-top:32px;flex-wrap:wrap;align-items:center;}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;
+    background:var(--seal);color:var(--seal-ink);
+    font-weight:700;font-size:.94rem;padding:13px 24px;
+    border-radius:3px;text-decoration:none;border:1px solid var(--seal);
+    transition:transform .12s ease,box-shadow .12s ease;
+  }
+  .btn:hover{transform:translateY(-1px);box-shadow:0 6px 14px -8px var(--seal);}
+  .btn:focus-visible{outline:2px solid var(--focus);outline-offset:3px;}
+  .btn-ghost{color:var(--ink-soft);font-size:.88rem;text-decoration:none;border-bottom:1px solid var(--line-strong);padding-bottom:2px;}
+  .btn-ghost:hover{color:var(--leaf);border-color:var(--leaf);}
+
+  .label-card{
+    background:var(--card);border:1px solid var(--line-strong);
+    padding:26px 24px 22px;position:relative;
+    box-shadow:5px 5px 0 -1px var(--paper-alt),5px 5px 0 0 var(--line);
+  }
+  .label-card .lc-head{
+    display:flex;justify-content:space-between;align-items:flex-start;
+    border-bottom:1px dashed var(--line-strong);padding-bottom:14px;margin-bottom:14px;
+  }
+  .label-card .lc-title{font-family:"Noto Serif TC",serif;font-weight:700;font-size:1.04rem;}
+  .label-card .lc-sub{font-family:"IBM Plex Mono",monospace;font-size:.66rem;color:var(--ink-faint);margin-top:4px;letter-spacing:.06em;}
+  .label-card dl{margin:0;}
+  .lc-row{display:grid;grid-template-columns:5.2em 1fr;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:.86rem;}
+  .lc-row:last-of-type{border-bottom:none;}
+  .lc-row dt{font-family:"IBM Plex Mono",monospace;font-size:.7rem;color:var(--leaf);letter-spacing:.04em;padding-top:2px;}
+  .lc-row dd{margin:0;color:var(--ink-soft);}
+  .seal-badge{
+    position:absolute;top:-16px;right:22px;width:64px;height:64px;border-radius:50%;
+    border:2.5px solid var(--seal);display:flex;align-items:center;justify-content:center;
+    background:var(--paper);color:var(--seal);transform:rotate(-9deg);
+    font-family:"Noto Serif TC",serif;font-weight:900;font-size:.82rem;line-height:1.15;text-align:center;
+    box-shadow:0 3px 8px -4px rgba(0,0,0,.35);
+  }
+  .seal-badge::after{content:"";position:absolute;inset:5px;border:1px solid var(--seal);border-radius:50%;}
+
+  section{padding:58px 0;border-top:1px solid var(--line);}
+  .sec-head{display:flex;align-items:baseline;gap:16px;margin-bottom:34px;flex-wrap:wrap;}
+  .sec-num{font-family:"IBM Plex Mono",monospace;font-size:.92rem;color:var(--camellia);font-weight:600;}
+  .sec-head h2{font-size:1.55rem;}
+  .sec-note{color:var(--ink-soft);font-size:.95rem;max-width:38em;}
+
+  .problem-list{display:grid;grid-template-columns:repeat(2,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line);}
+  .problem{padding:22px 24px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .problem .p-tag{font-family:"IBM Plex Mono",monospace;font-size:.68rem;color:var(--seal);letter-spacing:.06em;text-transform:uppercase;}
+  .problem h3{font-size:1.02rem;font-weight:700;margin-top:8px;font-family:"Noto Sans TC",sans-serif;}
+  .problem p{margin:8px 0 0;color:var(--ink-soft);font-size:.9rem;}
+
+  .plans{display:grid;grid-template-columns:1fr 1fr;gap:22px;}
+  .plan{background:var(--card);border:1px solid var(--line-strong);padding:26px 24px;position:relative;}
+  .plan.featured{border-color:var(--leaf);}
+  .plan .plan-kicker{font-family:"IBM Plex Mono",monospace;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint);}
+  .plan.featured .plan-kicker{color:var(--leaf);}
+  .plan h3{font-size:1.28rem;margin-top:6px;}
+  .plan .plan-for{margin-top:10px;color:var(--ink-soft);font-size:.9rem;}
+  .plan ul{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:10px;}
+  .plan li{display:flex;gap:10px;font-size:.9rem;}
+  .plan li::before{content:"";width:6px;height:6px;background:var(--camellia);margin-top:7px;flex:none;}
+  .plan.featured li::before{background:var(--leaf);}
+  .plan-badge{
+    position:absolute;top:-11px;left:24px;background:var(--leaf);color:var(--leaf-soft);
+    font-family:"IBM Plex Mono",monospace;font-size:.64rem;letter-spacing:.08em;padding:3px 10px;
+  }
+
+  .process{display:grid;grid-template-columns:repeat(3,1fr);}
+  .step{padding:20px 22px 20px 0;border-top:1px solid var(--line);}
+  .step .step-num{font-family:"IBM Plex Mono",monospace;font-size:1.3rem;color:var(--line-strong);font-weight:600;}
+  .step h3{font-size:.98rem;margin-top:6px;font-family:"Noto Sans TC",sans-serif;font-weight:700;}
+  .step p{margin:6px 0 0;color:var(--ink-soft);font-size:.86rem;}
+
+  .case{
+    background:var(--leaf-soft);border:1px solid var(--line-strong);padding:32px 30px;
+    display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start;
+  }
+  .case .case-eyebrow{font-family:"IBM Plex Mono",monospace;font-size:.7rem;letter-spacing:.1em;color:var(--leaf);text-transform:uppercase;}
+  .case h3{font-size:1.2rem;margin-top:8px;}
+  .case p{color:var(--ink-soft);margin-top:12px;font-size:.94rem;}
+  .case-stats{display:grid;gap:16px;}
+  .stat{border-left:2px solid var(--camellia);padding-left:14px;}
+  .stat .stat-num{font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:1.5rem;}
+  .stat .stat-label{font-size:.8rem;color:var(--ink-soft);margin-top:2px;}
+  .disclaimer{margin-top:22px;font-size:.78rem;color:var(--ink-faint);border-top:1px dashed var(--line-strong);padding-top:14px;}
+
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start;}
+  .field{margin-bottom:16px;}
+  .field label{display:block;font-family:"IBM Plex Mono",monospace;font-size:.7rem;letter-spacing:.06em;color:var(--ink-faint);margin-bottom:6px;text-transform:uppercase;}
+  .field .fill{border:1px dashed var(--line-strong);padding:10px 12px;font-size:.92rem;color:var(--ink-soft);background:var(--card);}
+  .field .fill a{text-decoration:none;}
+  .field .fill a:hover{color:var(--leaf);}
+  .contact-note{font-size:.86rem;color:var(--ink-soft);max-width:30em;margin:0;}
+  .contact-note strong{color:var(--ink);}
+
+  footer{border-top:1px solid var(--line);padding:26px 0 44px;}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:.78rem;color:var(--ink-faint);}
+
+  @media (prefers-reduced-motion: reduce){
+    *{transition:none !important;animation:none !important;}
+  }
+
+  @media (max-width:820px){
+    .hero{padding:44px 0 40px;}
+    .hero-grid{grid-template-columns:1fr;gap:38px;}
+    .problem-list{grid-template-columns:1fr;}
+    .plans{grid-template-columns:1fr;}
+    .process{grid-template-columns:1fr;}
+    .process .step{padding-right:0;}
+    .case{grid-template-columns:1fr;padding:26px 22px;}
+    .contact-grid{grid-template-columns:1fr;}
+    .topnav{display:none;}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">正豐生化科技 <small>PLANT PROTECTION FILING</small></div>
+    <nav class="topnav">
+      <a href="#problems">常見卡關</a>
+      <a href="#plans">服務方案</a>
+      <a href="#process">流程</a>
+      <a href="#case">案例</a>
+      <a href="#contact">聯絡</a>
+    </nav>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">免登記植物保護資材　產品登錄代辦</div>
+      <h1>從配方，到<span class="accent">核准字號</span>。</h1>
+      <p class="lede">
+        免登記植物保護資材產品登錄——法規比對、文件撰擬、送件與補正協助，一次到位。
+        您專心把配方做好，剩下的表格、附表序號與往返補件，交給我們處理。
+      </p>
+      <div class="cta-row">
+        <a class="btn" href="https://forms.gle/d6s9QHsk9RyJGTMs8" target="_blank" rel="noopener">填寫諮詢表單</a>
+        <a class="btn-ghost" href="#case">看一個實際案例 →</a>
+      </div>
+    </div>
+
+    <div class="label-card">
+      <div class="seal-badge">正豐<br>生化</div>
+      <div class="lc-head">
+        <div>
+          <div class="lc-title">服務內容登錄卡</div>
+          <div class="lc-sub">SERVICE SPEC · REF. 附表序號 1–21</div>
+        </div>
+      </div>
+      <dl>
+        <div class="lc-row"><dt>適用範圍</dt><dd>甲殼素、皂素類、精油類、無機礦物等 21 項公告資材，及可添加成分清單 114 項</dd></div>
+        <div class="lc-row"><dt>服務特性</dt><dd>逐項比對附表與可添加清單，找出不合規成分並排除</dd></div>
+        <div class="lc-row"><dt>交付項目</dt><dd>申請表、成分表、來源與製程說明、標示樣張、送件檢核表</dd></div>
+        <div class="lc-row"><dt>注意事項</dt><dd>本服務不保證審查結果；核准與否之權責在農業部動植物防疫檢疫署。</dd></div>
+      </dl>
+    </div>
+  </div>
+</header>
+
+<section id="problems">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">01</span>
+      <h2>送件前，最容易卡關的地方</h2>
+    </div>
+    <p class="sec-note" style="margin-top:-18px;margin-bottom:28px;">
+      多數退件不是配方不安全，而是文件對不起來。以下是實際案件中反覆出現的問題。
+    </p>
+    <div class="problem-list">
+      <div class="problem">
+        <div class="p-tag">成分歸類</div>
+        <h3>原料不在公告清單內</h3>
+        <p>助劑、萃取物看似天然，卻既非附表 21 項資材，也不在可添加成分清單 114 項——一旦如此，就得補附毒理資料，或整個重新設計配方。</p>
+      </div>
+      <div class="problem">
+        <div class="p-tag">來源查核</div>
+        <h3>供應商資料交代不清</h3>
+        <p>只寫「國內合格廠商」而未具名，是最常見的補正原因；SDS 上的供應商，也常與實際採購來源對不上。</p>
+      </div>
+      <div class="problem">
+        <div class="p-tag">標示用字</div>
+        <h3>誤用禁止字眼</h3>
+        <p>「食品級」「無毒性」「立即見效」「絕對安全」——這些看似無害的行銷用語，在審核原則裡都是明文禁止登載的誇張字樣。</p>
+      </div>
+      <div class="problem">
+        <div class="p-tag">格式規範</div>
+        <h3>送件格式不合規定</h3>
+        <p>A4 單面、需製作目錄索引、標示樣張限一張 A4、申請表須蓋公司大小章——格式細節疏漏，一樣會被退回補正。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="plans">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">02</span>
+      <h2>服務方案</h2>
+    </div>
+    <div class="plans">
+      <div class="plan">
+        <div class="plan-kicker">方案一</div>
+        <h3>文件撰擬與送件</h3>
+        <p class="plan-for">適合：配方已確認、原料來源合法齊備的申請人</p>
+        <ul>
+          <li>免登記植物保護資材產品申請表填寫</li>
+          <li>產品組成成分及含量表（含 CAS No.、用途）</li>
+          <li>原料來源暨安全性聲明書、產品製程說明書</li>
+          <li>產品標示樣張設計（符合應載／避免登載事項）</li>
+          <li>送件文件整理、目錄索引製作</li>
+          <li>承辦補正通知回覆協助</li>
+        </ul>
+      </div>
+      <div class="plan featured">
+        <div class="plan-badge">含配方診斷</div>
+        <div class="plan-kicker">方案二</div>
+        <h3>合規診斷＋文件撰擬</h3>
+        <p class="plan-for">適合：不確定配方成分能否過關、或曾被退件的申請人</p>
+        <ul>
+          <li>方案一之全部內容</li>
+          <li>逐項比對配方與附表 21 項、可添加清單 114 項</li>
+          <li>找出不合規或名實不符之成分</li>
+          <li>提出清單內合法替代成分建議</li>
+          <li>重新設計配方後之全套文件撰擬</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">03</span>
+      <h2>送件流程</h2>
+    </div>
+    <div class="process">
+      <div class="step"><div class="step-num">01</div><h3>資料蒐集</h3><p>產品配方、原料來源、各成分供應商 SDS</p></div>
+      <div class="step"><div class="step-num">02</div><h3>法規比對</h3><p>逐項核對附表序號與可添加成分清單，確認合規</p></div>
+      <div class="step"><div class="step-num">03</div><h3>文件撰擬</h3><p>申請表、成分表、來源聲明書、製程說明書、標示樣張</p></div>
+      <div class="step"><div class="step-num">04</div><h3>格式整理</h3><p>依規定製作目錄索引，A4 單面排版，用印確認</p></div>
+      <div class="step"><div class="step-num">05</div><h3>送件</h3><p>依防檢署申報管道送出，並留存完整申請紀錄</p></div>
+      <div class="step"><div class="step-num">06</div><h3>補正與追蹤</h3><p>收到補正通知即時準備回覆，核准後回填登錄字號</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="case">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">04</span>
+      <h2>示範案例</h2>
+    </div>
+    <div class="case">
+      <div>
+        <div class="case-eyebrow">附表序號 7・苦茶粕（皂素）</div>
+        <h3>茶皂素基軟體動物防治資材</h3>
+        <p>
+          原始配方中有一項成膜助劑，既非公告資材，也不在可添加成分清單內——若照原樣送件，
+          須額外檢附毒理與安全風險評估報告。經逐項比對法規後，改以清單內合法之成膜助劑
+          替換，並將原料來源改為國內已登錄之公告資材，重新設計出一版完全合規的配方。
+        </p>
+        <p>
+          全套 8 項文件（申請表、成分表、來源聲明書、製程說明書、標示樣張、SDS、送件
+          檢核表、原料來源廠商一覽表）備齊後送件，經 1 次補正（原料來源廠商具名）後
+          完成查核。
+        </p>
+        <div class="disclaimer">
+          為保護客戶配方之營業秘密，案例中之精確配比與供應商名稱已略去，僅呈現具代表性之處理方式。
+        </div>
+      </div>
+      <div class="case-stats">
+        <div class="stat"><div class="stat-num">8</div><div class="stat-label">份送件文件</div></div>
+        <div class="stat"><div class="stat-num">1</div><div class="stat-label">次補正即通過原料查核</div></div>
+        <div class="stat"><div class="stat-num">0</div><div class="stat-label">項需另附毒理資料的成分</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">05</span>
+      <h2>預約諮詢</h2>
+    </div>
+    <div class="contact-grid">
+      <div>
+        <p class="contact-note">
+          先告訴我們您的產品類型與目前配方，我們會回覆<strong>初步可行性判斷</strong>——
+          是否有機會走免登記資材、屬於哪個附表序號、大致需要準備哪些文件。
+          您提供的配方資料僅供評估用途，我們會保密處理。
+        </p>
+        <div class="cta-row" style="margin-top:22px;">
+          <a class="btn" href="https://forms.gle/d6s9QHsk9RyJGTMs8" target="_blank" rel="noopener">填寫諮詢表單</a>
+        </div>
+        <div class="field" style="margin-top:28px;">
+          <label>聯絡窗口</label>
+          <div class="fill">正豐生化科技股份有限公司</div>
+        </div>
+        <div class="field">
+          <label>Email</label>
+          <div class="fill"><a href="mailto:chengfongtw@gmail.com">chengfongtw@gmail.com</a></div>
+        </div>
+        <div class="field">
+          <label>電話</label>
+          <div class="fill"><a href="tel:+88655975528">05-5975528</a></div>
+        </div>
+      </div>
+      <div class="label-card" style="align-self:start;">
+        <div class="lc-head">
+          <div>
+            <div class="lc-title">諮詢前，請先準備</div>
+            <div class="lc-sub">BEFORE YOU REACH OUT</div>
+          </div>
+        </div>
+        <dl>
+          <div class="lc-row"><dt>基本</dt><dd>產品用途（防除害蟲／病菌／軟體動物等）</dd></div>
+          <div class="lc-row"><dt>配方</dt><dd>全成分名稱與大致含量（毋須精確配比）</dd></div>
+          <div class="lc-row"><dt>來源</dt><dd>原料是國內製造或國外輸入</dd></div>
+          <div class="lc-row"><dt>現況</dt><dd>是否曾送件、是否收過補正或退件通知</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>正豐生化科技股份有限公司・免登記植物保護資材登記代辦</div>
+    <div>本頁面服務內容為草案，實際範圍與收費以合作前確認為準</div>
+  </div>
+</footer>
+
+</body>
+</html>
