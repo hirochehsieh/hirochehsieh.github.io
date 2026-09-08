@@ -159,6 +159,22 @@
   .sec-head h2{font-size:1.55rem;}
   .sec-note{color:var(--ink-soft);font-size:.95rem;max-width:38em;}
 
+  .intro-p{color:var(--ink-soft);font-size:.98rem;max-width:44em;margin:0 0 16px;}
+  .intro-p strong{color:var(--ink);}
+  .callout{
+    background:var(--card);border:1px solid var(--line-strong);border-left:3px solid var(--seal);
+    padding:16px 20px;margin:22px 0 30px;font-size:.95rem;color:var(--ink-soft);max-width:44em;
+  }
+  .callout strong{color:var(--ink);}
+  .cmp-wrap{overflow-x:auto;border:1px solid var(--line-strong);margin-top:6px;}
+  .cmp{width:100%;min-width:640px;border-collapse:collapse;font-size:.89rem;}
+  .cmp th,.cmp td{padding:12px 16px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;}
+  .cmp thead th{background:var(--paper-alt);font-family:"Noto Serif TC",serif;font-weight:700;font-size:.93rem;}
+  .cmp thead th.hl{color:var(--leaf);}
+  .cmp tbody th{font-weight:700;width:23%;font-family:"Noto Sans TC",sans-serif;color:var(--ink);}
+  .cmp td.hl{background:var(--leaf-soft);color:var(--ink);}
+  .cmp tbody tr:last-child th,.cmp tbody tr:last-child td{border-bottom:none;}
+
   .problem-list{display:grid;grid-template-columns:repeat(2,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line);}
   .problem{padding:22px 24px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);}
   .problem .p-tag{font-family:"IBM Plex Mono",monospace;font-size:.68rem;color:var(--seal);letter-spacing:.06em;text-transform:uppercase;}
@@ -235,6 +251,7 @@
   <div class="topbar-inner">
     <div class="brand">正豐生化科技 <small>PLANT PROTECTION FILING</small></div>
     <nav class="topnav">
+      <a href="#about">認識資材</a>
       <a href="#problems">常見卡關</a>
       <a href="#plans">服務方案</a>
       <a href="#process">流程</a>
@@ -281,10 +298,89 @@
   </div>
 </header>
 
-<section id="problems">
+<section id="about">
   <div class="wrap">
     <div class="sec-head">
       <span class="sec-num">01</span>
+      <h2>什麼是免登記植物保護資材？</h2>
+    </div>
+    <p class="intro-p">
+      它是<strong>經農業部公告、安全性高到不必以農藥管理的植物保護資材</strong>。依規定，經公告之
+      免登記植物保護資材<strong>不適用農藥管理法</strong>，但其標示、宣傳或廣告不得有虛偽或誇張之情事。
+    </p>
+    <p class="intro-p">
+      這類資材須符合農藥管理法第五條之定義且具基本藥效，並具備低毒性、無環境危害、免訂殘留容許量等
+      特性。目前公告品項共 <strong>21 項</strong>，涵蓋甲殼素、苦茶粕（皂素）、苦楝油、矽藻土、碳酸氫鈉、
+      柑桔精油、肉桂精油、磷酸鐵等；另有<strong>可添加之其他成分清單 114 項</strong>，供配方中作為助劑使用。
+    </p>
+
+    <div class="callout">
+      <strong>免登記，不等於免申請。</strong>產品上市前，仍須主動向農業部動植物防疫檢疫署申請
+      產品登錄，取得登錄字號（植保製字／植保進字第○○○○○號）後，才能合法販售。
+      這道手續，正是我們代辦的部分。
+    </div>
+
+    <h3 style="font-size:1.1rem;margin-bottom:10px;">與農藥的差異</h3>
+    <div class="cmp-wrap">
+      <table class="cmp">
+        <thead>
+          <tr>
+            <th scope="col">比較項目</th>
+            <th scope="col" class="hl">免登記植物保護資材</th>
+            <th scope="col">農藥</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">法律適用</th>
+            <td class="hl">不適用農藥管理法</td>
+            <td>受農藥管理法完整規範</td>
+          </tr>
+          <tr>
+            <th scope="row">可用成分</th>
+            <td class="hl">限公告附表 21 項，助劑限可添加成分清單 114 項</td>
+            <td>依核准登記之有效成分</td>
+          </tr>
+          <tr>
+            <th scope="row">毒理資料</th>
+            <td class="hl">成分屬公告資材或可添加成分者，得免檢附</td>
+            <td>須檢附完整毒理試驗資料</td>
+          </tr>
+          <tr>
+            <th scope="row">藥效資料</th>
+            <td class="hl">使用方法及範圍未逾公告者，得免檢附</td>
+            <td>須檢附田間藥效試驗資料</td>
+          </tr>
+          <tr>
+            <th scope="row">殘留容許量</th>
+            <td class="hl">免訂定</td>
+            <td>須訂定並符合標準</td>
+          </tr>
+          <tr>
+            <th scope="row">取得方式</th>
+            <td class="hl">申請產品登錄，核發登錄字號</td>
+            <td>申請農藥許可證</td>
+          </tr>
+          <tr>
+            <th scope="row">適用產品</th>
+            <td class="hl">天然素材、低風險之植物保護資材</td>
+            <td>需較強防治效果之化學製劑</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="intro-p" style="margin-top:22px;">
+      不確定您的產品該走哪一條路？<a href="#contact" style="color:var(--leaf);">填寫諮詢表單</a>，
+      我們會回覆初步可行性判斷。
+    </p>
+  </div>
+</section>
+
+<section id="problems">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">02</span>
       <h2>送件前，最容易卡關的地方</h2>
     </div>
     <p class="sec-note" style="margin-top:-18px;margin-bottom:28px;">
@@ -318,7 +414,7 @@
 <section id="plans">
   <div class="wrap">
     <div class="sec-head">
-      <span class="sec-num">02</span>
+      <span class="sec-num">03</span>
       <h2>服務方案</h2>
     </div>
     <div class="plans">
@@ -363,7 +459,7 @@
 <section id="process">
   <div class="wrap">
     <div class="sec-head">
-      <span class="sec-num">03</span>
+      <span class="sec-num">04</span>
       <h2>送件流程</h2>
     </div>
     <div class="process">
@@ -380,7 +476,7 @@
 <section id="case">
   <div class="wrap">
     <div class="sec-head">
-      <span class="sec-num">04</span>
+      <span class="sec-num">05</span>
       <h2>示範案例</h2>
     </div>
     <div class="case">
@@ -411,7 +507,7 @@
 <section id="contact">
   <div class="wrap">
     <div class="sec-head">
-      <span class="sec-num">05</span>
+      <span class="sec-num">06</span>
       <h2>預約諮詢</h2>
     </div>
     <div class="contact-grid">
